@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "first_name": "Ailyn",
+    "last_name": "Denisevich",
+    "email": "adenisevich0@vimeo.com",
+    "gender": "Female",
+    "ip_address": "200.50.65.102"
+  },
+  {
+    "id": 2,
+    "first_name": "Shina",
+    "last_name": "Schwandt",
+    "email": "sschwandt1@miitbeian.gov.cn",
+    "gender": "Female",
+    "ip_address": "215.157.218.25"
+  },
+  {
+    "id": 3,
+    "first_name": "Lainey",
+    "last_name": "Keling",
+    "email": "lkeling2@skyrock.com",
+    "gender": "Female",
+    "ip_address": "105.114.163.55"
+  },
+  {
+    "id": 4,
+    "first_name": "Devi",
+    "last_name": "Krollmann",
+    "email": "dkrollmann3@dailymail.co.uk",
+    "gender": "Female",
+    "ip_address": "107.155.11.73"
+  },
+  {
+    "id": 5,
+    "first_name": "Merrile",
+    "last_name": "Fandrich",
+    "email": "mfandrich4@cornell.edu",
+    "gender": "Polygender",
+    "ip_address": "127.217.229.99"
+  },
+  {
+    "id": 6,
+    "first_name": "Tedie",
+    "last_name": "Groves",
+    "email": "tgroves5@weebly.com",
+    "gender": "Male",
+    "ip_address": "164.116.250.194"
+  },
+  {
+    "id": 7,
+    "first_name": "Annice",
+    "last_name": "Foster-Smith",
+    "email": "afostersmith6@answers.com",
+    "gender": "Female",
+    "ip_address": "0.217.119.20"
+  },
+  {
+    "id": 8,
+    "first_name": "Gracia",
+    "last_name": "Maddy",
+    "email": "gmaddy7@nba.com",
+    "gender": "Female",
+    "ip_address": "204.1.180.121"
+  },
+  {
+    "id": 9,
+    "first_name": "Vinny",
+    "last_name": "Baterip",
+    "email": "vbaterip8@hud.gov",
+    "gender": "Female",
+    "ip_address": "153.174.23.195"
+  },
+  {
+    "id": 10,
+    "first_name": "Curt",
+    "last_name": "Mowson",
+    "email": "cmowson9@spotify.com",
+    "gender": "Male",
+    "ip_address": "60.16.202.193"
+  }
+]

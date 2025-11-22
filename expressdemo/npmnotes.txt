@@ -1,0 +1,10 @@
+1. npm init   intialise a new node project
+2. npm install packagename , npm i packagename ,npm i packagename@version   install a package locally
+3. npm install -g packagename -->  install package globally
+4. npm uninstall packagename  --> uninstall a package
+5. npm update   --> update all packages with latest version
+6. npm list     --> show installed packages
+7. npm run scriptname -> to run custom script 
+8. npm version   --> show npm version 
+9. npm help  --> show help
+10. npm cache clean --force  --> clean npm cache

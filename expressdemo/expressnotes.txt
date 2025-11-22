@@ -1,0 +1,26 @@
+express -> is fast , lightweight and flexible node js framework used to build web servers and api
+--> it is a library.
+-------------------------------------------------
+express give used
+
+    routing 
+    middleware
+    api servers
+    integration 
+
+
+where 
+    rest apis
+    microservices
+    single page app 
+    web app 
+    auth servers , chat app 
+
+
+Rest api
+
+get all users  =>  get/api/users
+get users with id  => get/ api/users/1  => get/api/users/:id
+
+
+api/valid? name = "" & password =
